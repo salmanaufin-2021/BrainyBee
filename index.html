@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+
+        <h1>BrainyBee</h1>
+        <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@700&display=swap" rel="stylesheet">
+        <!-- Progress -->
+        <div class="quiz-info">
+            <p id="question-number">Question 1 of 5</p>
+            <p id="timer">Time Left: 15s</p>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-bar">
+            <div id="progress-fill"></div>
+        </div>
+
+        <!-- Question -->
+        <div class="question-section">
+            <h2 id="question">
+                Question will appear here
+            </h2>
+        </div>
+
+        <!-- Answer Options -->
+        <div id="answer-buttons" class="answer-buttons">
+
+            <!-- Options added dynamically by JavaScript -->
+
+        </div>
+
+        <!-- Navigation Buttons -->
+        <div class="navigation-buttons">
+            <button id="prev-btn">Previous</button>
+            <button id="next-btn">Next</button>
+        </div>
+
+        <!-- Score Display -->
+        <div class="score-section">
+            <p>Score: <span id="score">0</span></p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
